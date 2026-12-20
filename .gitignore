@@ -1,0 +1,66 @@
+# Secretos: nunca al repositorio (solo .env.example, sin valores reales)
+.env
+.env.*
+!.env.example
+.claude/settings.local.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Node
+node_modules/
+.next/
+.turbo/
+
+# Builds y salidas generadas
+dist/
+build/
+reports/
+*.log
+
+# Sistema y editores
+.DS_Store
+Thumbs.db
+.idea/
+outbox/
+*.sqlite
+*.sqlite-journal
+
+# Material interno y asistentes de desarrollo
+CLAUDE.md
+AGENTS.md
+.claude/
+.cursor/
+.codex/
+docs/ESTADO.md
+docs/decisiones/
+docs/reto/
+docs/entrega/
+docs/img/
+docs/negocio/*
+!docs/negocio/pymbrain/
+docs/uso-ia.md
+docs/red-team.md
+docs/DEMO.md
+
+# Configuración privada y datos locales
+*.pem
+*.key
+*.p12
+*.pfx
+.streamlit/secrets.toml
+whatsapp-hack/config.json
+whatsapp-hack/*.log
+*.db
+*.sqlite-*
+data/*
+!data/demo/
+.vscode/
+artifacts/
